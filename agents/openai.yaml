@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书四屏壁纸"
+  short_description: "从主题制作四屏壁纸，按授权完成夸克交付、个人售卖上架和关联笔记"
+  default_prompt: "用 $xhs-wallpaper 做一套「雪落松窗」，按当前项目已确认的发布范围执行。"

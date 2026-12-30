@@ -1,0 +1,21 @@
+# Keep personal projects, buyer files and publication records outside this repository.
+壁纸店铺.json
+壁纸发布记录/
+历史发布.json
+01_四屏壁纸/
+02_上屏预览/
+03_上架草稿/
+04_创作记录/
+05_发布/
+*.zip
+.env
+.env.*
+*.log
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
