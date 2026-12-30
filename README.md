@@ -2,9 +2,47 @@
 
 给 Codex 一个主题，制作一组手机、平板和电脑静态壁纸，同时得到商品展示图、笔记文案和可以交付给买家的压缩包。生图使用 Codex 内置工具，制版和打包在本机完成，无需配置生图 API 密钥。
 
-> 第一次使用建议只做本地成品。安装技能不会替你登录、开店或授权发布。店铺配置、已售作品、网盘分享和发布记录均留在使用者自己的项目里。
+[上屏效果](#上屏效果) · [快速开始](#快速开始) · [交付规格](#一套包含什么) · [授权说明](#授权说明)
+
+## 上屏效果
+
+每张图里有四个画面。后方是电脑横屏，前排从左到右是平板竖屏、手机锁屏和手机主屏。点开图片可以查看较大的预览。
+
+<p align="center">
+  <a href="docs/previews/golden-koi.jpg"><img src="docs/previews/golden-koi.jpg" width="32%" alt="一池金光 · 金色锦鲤在深蓝水面转身，手机、平板和电脑四屏预览"></a>
+  <a href="docs/previews/three-lambs.jpg"><img src="docs/previews/three-lambs.jpg" width="32%" alt="三羊开泰 · 粉色云朵上的三只小羊从熟睡到醒来，四屏预览"></a>
+  <a href="docs/previews/sunlit-summit.jpg"><img src="docs/previews/sunlit-summit.jpg" width="32%" alt="日照金山 · 晨光越过山脊，雪峰由蓝转金，四屏预览"></a>
+</p>
+
+<p align="center">
+  <a href="docs/previews/midnight-tangerines.jpg"><img src="docs/previews/midnight-tangerines.jpg" width="32%" alt="零点橘灯 · 雪夜小店檐下的橘子灯从一盏亮到一排，四屏预览"></a>
+  <a href="docs/previews/january-leaf.jpg"><img src="docs/previews/january-leaf.jpg" width="32%" alt="一月新芽 · 陶杯里的嫩叶从蜷曲到舒展，四屏预览"></a>
+  <a href="docs/previews/midnight-fireworks.jpg"><img src="docs/previews/midnight-fireworks.jpg" width="32%" alt="零点花火 · 跨江大桥上空的烟花从升空到绽放，四屏预览"></a>
+</p>
+
+<details>
+<summary><strong>展开看锁屏与主屏的变化</strong> · 零点橘灯 / 一月新芽</summary>
+
+把两张静态图分别设为锁屏和主屏。解锁时，檐下的一盏橘灯变成了一整排，杯子里的卷叶也舒展成了心形。
+
+<p align="center">
+  <a href="docs/previews/midnight-tangerines-pair.jpg"><img src="docs/previews/midnight-tangerines-pair.jpg" width="48%" alt="零点橘灯的双屏笔记封面 · 左边亮一盏灯，右边五盏全亮"></a>
+  <a href="docs/previews/january-leaf-pair.jpg"><img src="docs/previews/january-leaf-pair.jpg" width="48%" alt="一月新芽的双屏笔记封面 · 左边是卷叶，右边是心形叶片"></a>
+</p>
+
+</details>
+
+这里只展示带设备外框的模拟效果图。仓库不包含原画、可直接设置的壁纸或买家压缩包。
+
+## 授权说明
+
+- **技能代码与文档**　仓库当前没有单独的 `LICENSE` 文件，未授予通用商用许可。公开仓库的查看、Fork 等权限见 [GitHub 服务条款](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users)。
+- **上屏示例图**　这些图片用于展示技能效果。公开展示未授予将示例图用作商品、广告或转售素材的许可。
+- **买家收到的壁纸**　示例配置里的 `"license": "personal"` 对应[买家使用说明](scripts/job.cjs)。默认仅供个人设备使用，可为自己的设备裁切，请勿转售、公开分发或商用。此字段只描述买家包的使用范围。
 
 ## 快速开始
+
+> 第一次使用建议只做本地成品。安装技能不会替你登录、开店或授权发布。店铺配置、网盘分享和发布记录均留在使用者自己的项目里。
 
 在 PowerShell 里把仓库克隆到技能目录，目标目录应当为空或尚未创建。
 
